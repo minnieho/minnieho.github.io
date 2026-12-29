@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dr. Minnie Ho — Publications &amp; Patents</title>
+  <style>
+    :root {
+      --primary: #1a365d;
+      --accent: #2b6cb0;
+      --gold: #b7791f;
+      --gold-bg: #fefcbf;
+      --bg: #f7fafc;
+      --card: #ffffff;
+      --text: #1a202c;
+      --muted: #4a5568;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      margin: 0;
+      line-height: 1.6;
+    }
+    header {
+      background: var(--primary);
+      color: #fff;
+      padding: 2.5rem 1.5rem 2rem;
+      border-bottom: 4px solid var(--accent);
+    }
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 0 1.25rem;
+    }
+    header h1 {
+      margin: 0 0 0.25rem;
+      font-size: 2rem;
+      letter-spacing: -0.02em;
+    }
+    header p {
+      margin: 0.25rem 0;
+      color: #e2e8f0;
+      font-size: 1rem;
+    }
+    .header-links {
+      margin-top: 1rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      font-size: 0.9rem;
+    }
+    .header-links a {
+      color: #fff;
+      background: rgba(255,255,255,0.14);
+      text-decoration: none;
+      padding: 0.35rem 0.75rem;
+      border-radius: 4px;
+      transition: background 0.15s;
+    }
+    .header-links a:hover { background: rgba(255,255,255,0.25); }
+    main { padding: 2rem 0 4rem; }
+    .stats-bar {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 1rem;
+      margin-bottom: 1.75rem;
+    }
+    .stat-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1rem 1.25rem;
+      text-align: center;
+    }
+    .stat-card .num {
+      font-size: 1.65rem;
+      font-weight: 700;
+      color: var(--primary);
+    }
+    .stat-card .label {
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      align-items: center;
+      margin-bottom: 1.5rem;
+    }
+    .search-box {
+      flex: 1 1 260px;
+      padding: 0.6rem 0.9rem;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      font-size: 0.95rem;
+    }
+    .tab-btn {
+      padding: 0.55rem 1rem;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: 500;
+      font-size: 0.9rem;
+    }
+    .tab-btn.active {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+    }
+    section h2 {
+      color: var(--primary);
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 0.4rem;
+      margin-top: 2rem;
+    }
+    .entry {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent);
+      border-radius: 6px;
+      padding: 1rem 1.25rem;
+      margin-bottom: 0.85rem;
+    }
+    .entry.award {
+      border-left-color: var(--gold);
+    }
+    .entry-title {
+      font-weight: 600;
+      font-size: 1rem;
+      margin-bottom: 0.2rem;
+      color: var(--primary);
+    }
+    .entry-meta {
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    .badge {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.15rem 0.5rem;
+      border-radius: 999px;
+      margin-left: 0.4rem;
+      vertical-align: middle;
+    }
+    .badge-award { background: var(--gold-bg); color: var(--gold); }
+    .badge-year { background: #ebf8ff; color: var(--accent); }
+    .badge-patent { background: #edf2f7; color: #2d3748; }
+    .entry-links {
+      margin-top: 0.45rem;
+      font-size: 0.85rem;
+    }
+    .entry-links a {
+      color: var(--accent);
+      text-decoration: none;
+      margin-right: 1rem;
+    }
+    .entry-links a:hover { text-decoration: underline; }
+    .hidden { display: none; }
+    footer {
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--muted);
+      padding: 2rem 1rem;
+      border-top: 1px solid var(--border);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Dr. Minnie Ho</h1>
+      <p>Senior Principal Engineer, Intel Corporation &bull; Ph.D. Electrical Engineering &amp; M.S. Computer Science, Stanford University</p>
+      <p>Publications &amp; Issued U.S. Patents Archive</p>
+      <div class="header-links">
+        <a href="https://orcid.org/0000-0003-0542-8180" target="_blank" rel="noopener">ORCID: 0000-0003-0542-8180</a>
+        <a href="mailto:minnieho@alumni.princeton.edu">minnieho@alumni.princeton.edu</a>
+        <a href="https://scholar.google.com/scholar?q=Minnie+Ho+Intel+Stanford" target="_blank" rel="noopener">Search on Google Scholar</a>
+        <a href="https://patents.google.com/?inventor=Minnie+Ho&assignee=Intel" target="_blank" rel="noopener">Search on Google Patents</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="stats-bar">
+      <div class="stat-card">
+        <div class="num" id="pub-count">20</div>
+        <div class="label">Selected Publications</div>
+      </div>
+      <div class="stat-card">
+        <div class="num" id="patent-count">46</div>
+        <div class="label">Issued U.S. Patents Listed</div>
+      </div>
+      <div class="stat-card">
+        <div class="num">2013</div>
+        <div class="label">IEEE Stephen O. Rice Award</div>
+      </div>
+    </div>
+
+    <div class="controls">
+      <input type="text" id="searchInput" class="search-box" placeholder="Search by title, co-author, venue, or patent number..." />
+      <button class="tab-btn active" data-filter="all">All</button>
+      <button class="tab-btn" data-filter="pub">Publications</button>
+      <button class="tab-btn" data-filter="patent">Patents</button>
+    </div>
+
+    <section id="publications-section">
+      <h2>Peer-Reviewed Publications</h2>
+      <div id="pub-list"></div>
+    </section>
+
+    <section id="patents-section">
+      <h2>Issued U.S. Patents</h2>
+      <div id="patent-list"></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      Prepared for public viewing &amp; promotion committee review &bull; Dr. Minnie Ho &bull; <a href="https://orcid.org/0000-0003-0542-8180" target="_blank" rel="noopener" style="color: #2b6cb0; text-decoration: none;">ORCID 0000-0003-0542-8180</a>
+    </div>
+  </footer>
+
+  <script>
+    const publications = [
+      { year: "2020", authors: "P. Weingertner, M. Ho, A. Timofeev, S. Aubert, G. Pita-Gil", title: "Monte Carlo Tree Search With Reinforcement Learning for Motion Planning", venue: "IEEE 23rd International Conference on Intelligent Transportation Systems (2020 ITSC)" },
+      { year: "2013", authors: "Sen-Hung Wang, Hsuan-Jung Su, Hung-Yun Hsieh, Shu-ping Yeh, M. Ho", title: "Random access design for clustered wireless machine to machine networks", venue: "First International Black Sea Conference on Communications and Networking (2013 BlackSeaCom)" },
+      { year: "2011", authors: "C. Suh, M. Ho, and D.N.C. Tse", title: "Downlink Interference Alignment", venue: "IEEE Transactions on Communications, Sept 2011, pp. 2616-2626, vol. 59, issue 9", award: "Stephen O. Rice Best Journal Paper Award (IEEE ComSoc, ICC'2013)" },
+      { year: "2010", authors: "C. Suh, M. Ho, D.N.C. Tse", title: "Downlink Interference Alignment", venue: "IEEE Global Telecommunications Conference (GLOBECOM 2010), Dec. 6-10, 2010, pp. 1-5" },
+      { year: "2009", authors: "C. Chen, Y. Choi, N. Himayat, M. Ho, V. Kravtsov, G. Li, et al.", title: "Multi-user MIMO and adaptive frequency reuse for next-generation mobile broadband networks", venue: "IEEE International Conference on Acoustics, Speech, and Signal Processing (ICASSP), April 19-24, 2009, pp. 3617-3620" },
+      { year: "2007", authors: "J. Shi and M. Ho", title: "MIMO broadcast channels with channel estimation", venue: "IEEE International Conference on Communications (ICC), June 2007, pp. 1042-1047" },
+      { year: "2007", authors: "W. Choi, N. Himayat, S. Talwar, M. Ho", title: "The Effects of Co-channel Interference on Spatial Diversity Techniques", venue: "IEEE Wireless Communications and Networking Conference (WCNC), March 2007, pp. 1936-1941" },
+      { year: "2005", authors: "K. Yu, Q. Li, M. Ho", title: "Measurement investigation of tap and cluster angular spreads at 5.2 GHz", venue: "IEEE Transactions on Antennas and Propagation, July 2005, pp. 2156-2160, vol. 53, issue 7" },
+      { year: "2004", authors: "L. Shao, S. Sandhu, M. Ho", title: "High rate space frequency block codes for next generation 802.11 WLANs", venue: "IEEE International Conference on Communications (ICC), June 2004, pp. 2995-2999, vol. 5" },
+      { year: "2003", authors: "B. Bangerter, E. Jacobsen, M. Ho, A. Stephens, A. Maltsev", title: "High-throughput Wireless LAN air interface", venue: "Intel Technology Journal, 2003" },
+      { year: "2003", authors: "S. Sandhu and M. Ho", title: "Analog combining of multiple receive antennas with OFDM", venue: "IEEE International Conference on Communications (ICC), May 2003, pp. 3428-3432, vol. 5" },
+      { year: "2003", authors: "A.S.Y. Poon and M. Ho", title: "Indoor multiple-antenna channel characterization from 2 to 8 GHz", venue: "IEEE International Conference on Communications (ICC), May 2003, pp. 3519-3523, vol. 5" },
+      { year: "2002", authors: "L. Rusch, C. Prettie, D. Cheung, Q. Li, M. Ho", title: "Characterization of UWB propagation from 2 to 8 GHz in a residential environment", venue: "IEEE Conference on Ultra Wideband Systems and Technologies, 2002, pp. 65-69" },
+      { year: "2002", authors: "C. Prettie, D. Cheung, L. Rusch, M. Ho", title: "Spatial correlation of UWB signals in a home environment", venue: "IEEE Conference on Ultra Wideband Systems and Technologies, 2002, pp. 65-69" },
+      { year: "2002", authors: "M. Ho, V.S. Somayazulu, J. Foerster, S. Roy", title: "A differential detector for an ultra-wideband communications system", venue: "IEEE Vehicular Technology Conference (VTC Spring 2002), pp. 1896-1900, vol. 4" },
+      { year: "1997", authors: "M. Ho", title: "Performance bounds for serially-concatenated trellis-coded modulation", venue: "31st Asilomar Conference on Signals, Systems & Computers, Nov 2-5, 1997, pp. 1364-1368, vol. 2" },
+      { year: "1996", authors: "M. Ho, J.M. Cioffi, J.A.C. Bingham", title: "Discrete Multitone Echo Cancelation", venue: "IEEE Transactions on Communications, July 1996, pp. 817-825, vol. 44, issue 7" },
+      { year: "1994", authors: "M. Ho and J.M. Cioffi", title: "Timing recovery for echo-cancelled discrete multitone systems", venue: "IEEE International Conference on Communications (ICC), May 1994, pp. 307-310, vol. 1" },
+      { year: "1993", authors: "M. Ho, J.M. Cioffi, J.A.C. Bingham", title: "High-speed full-duplex echo cancellation for discrete multitone modulation", venue: "IEEE International Conference on Communications (ICC), May 1993, pp. 772-776, vol. 2" },
+      { year: "1992", authors: "M. Ho and J.M. Cioffi", title: "A finite precision analysis of the block-gradient adaptive data-driven echo canceller", venue: "IEEE Transactions on Communications, May 1992, pp. 940-946, vol. 40, issue 5" }
+    ];
+
+    const patents = [
+      { num: "US9432155", date: "Aug 30, 2016", authors: "Q. Li, M. Ho, A. Stephens", title: "Parallel wireless communication apparatus, method, and system" },
+      { num: "US9247384", date: "Jan 26, 2016", authors: "M. Junkar, J. Su, M. Ho", title: "Geofencing techniques" },
+      { num: "US9167571", date: "Oct 20, 2015", authors: "M. Ho, Q. Li, X. Lin, S. Somayazulu", title: "Basestation and method for resource allocation using localized and distributed resource blocks" },
+      { num: "US9083403", date: "July 14, 2015", authors: "X. Lin, Q. Li, K. Holt, R. Blackham, M. Ho", title: "Multiple Input, Multiple Output Wireless Communication System, associated methods and data structures" },
+      { num: "US894813", date: "Feb 3, 2015", authors: "Q. Li, M. Ho, A. Stephens", title: "Parallel wireless communication apparatus, method, and system (note: verify full patent number from CV)" },
+      { num: "US8934567", date: "Jan 13, 2015", authors: "X. Lin, Q. Li, K. Holt, R. Blackham, M. Ho", title: "Multiple Input, Multiple Output Wireless Communication System, associated methods and data structures" },
+      { num: "US8718541", date: "May 6, 2014", authors: "Q. Li, X. Lin, M. Ho, A. Davydov, A. Pudeyev, A. Maltsev", title: "Techniques for optimal location and configuration of infrastructure relay nodes in wireless networks" },
+      { num: "US8705645", date: "April 22, 2014", authors: "J. Sadowsky, M. Ho, S. Sandhu, A. Maltsev, E. Jacobsen, A. Sadri", title: "MIMO transmitter and method for transmitting OFDM symbols" },
+      { num: "US8665981", date: "March 4, 2014", authors: "X. Lin, Q. Li, K. Holt, R. Blackham, M. Ho", title: "Multiple input, multiple output wireless communication system, associated methods and data structures (cont. of 8,068,554)" },
+      { num: "US8488709", date: "July 16, 2013", authors: "Q. Li, G. Li, X. Lin, M. Ho", title: "Providing CQI feedback with common code rate to a transmitter station" },
+      { num: "US8422583", date: "April 16, 2013", authors: "Q. Li, G. Li, X. Lin, M. Ho", title: "Providing CQI feedback with common code rate to a transmitter station (cont. of 7,830,977)" },
+      { num: "US8401563", date: "March 19, 2013", authors: "Q. Li, X. Lin, V.S. Somayazulu, M. Ho", title: "Downlink resource allocation and mapping (cont. of 8,041,362)" },
+      { num: "US8396147", date: "March 12, 2013", authors: "J. Sadowsky, M. Ho, S. Sandhu, A. Maltsev, E. Jacobsen, A. Sadri", title: "MIMO transmitter and method for transmitting a group of sequential OFDM symbols (cont. of 7,885,346)" },
+      { num: "US8301155", date: "Oct 30, 2012", authors: "M. Ho, Q. Li, X. Lin, V.S. Somayazulu, S. Talwar", title: "Base station and method for resource allocation using localized and distributed resource blocks" },
+      { num: "US8199723", date: "June 12, 2012", authors: "Q. Li, M. Ho, A. Stephens", title: "Parallel wireless communication apparatus, method, and system" },
+      { num: "US8131306", date: "March 26, 2012", authors: "M. Ho, Q. Li, X. Lin, V.S. Somayazulu, S. Talwar", title: "Wireless access network and method for allocating data subcarriers within a downlink subframe based on grouping of user stations" },
+      { num: "US8068554", date: "Nov 29, 2011", authors: "X. Lin, Q. Li, K. Holt, R. Blackham, M. Ho", title: "Multiple input, multiple output wireless communication system, associated methods and data structures" },
+      { num: "US8045992", date: "Oct 25, 2011", authors: "R. Vannithamby, M. Ho, Q. Li", title: "Uplink and downlink control signaling in wireless networks" },
+      { num: "US8041362", date: "Oct 18, 2011", authors: "Q. Li, X. Lin, V.S. Somayazulu, M. Ho", title: "Downlink resource allocation and mapping" },
+      { num: "US8019010", date: "Sept 13, 2011", authors: "J. Sadowsky, M. Ho, S. Sandhu, A. Maltsev, E. Jacobsen, A. Sadri", title: "OFDM transmitter and method for multi-user MIMO transmissions" },
+      { num: "US7890833", date: "Feb 15, 2011", authors: "B. Xia, M. Ho, E. Jacobsen", title: "Wireless communication using codeword encoded with high-rate code" },
+      { num: "US7885346", date: "Feb 8, 2011", authors: "J. Sadowsky, M. Ho, S. Sandhu, A. Maltsev, E. Jacobsen, A. Sadri", title: "MIMO transmitter and method for transmitting an OFDM symbol in accordance with an IEEE 802.11 communication standard" },
+      { num: "US7876839", date: "Jan 25, 2011", authors: "X. Dong, Q. Li, M. Ho, H. Zheng, H. Sun, S. Talwar", title: "Receiver and method for channel estimation for multicarrier communication systems" },
+      { num: "US7839836", date: "Nov 23, 2010", authors: "A. Stephens, Q. Li, X. Lin, M. Ho", title: "Arranging SDMA poll groups by response length" },
+      { num: "US7830977", date: "Nov 9, 2010", authors: "Q. Li, G. Li, X. Lin, M. Ho", title: "Providing CQI feedback with common code rate to a transmitter station" },
+      { num: "US7822135", date: "Oct 26, 2010", authors: "J. Sadowsky, M. Ho, S. Sandhu, A. Maltsev, E. Jacobsen, A. Sadri", title: "MIMO transmitter and method for transmitting an OFDM symbol in accordance with an IEEE 802.11 communication standard over a plurality of spatial channels" },
+      { num: "US7804762", date: "Sept 28, 2010", authors: "A.P. Stephens, Q. Li, M. Ho", title: "Method and apparatus for implementing downlink SDMA in a wireless network" },
+      { num: "US7751368", date: "July 6, 2010", authors: "Q. Li, G. Li, X. Lin, M. Ho", title: "Providing CQI feedback to a transmitter station in a closed-loop MIMO system" },
+      { num: "US7746967", date: "June 29, 2010", authors: "M. Ho and S. Sandhu", title: "Beam-former and combiner for a multiple-antenna system" },
+      { num: "US7738579", date: "June 15, 2010", authors: "J. Sadowsky, M. Ho, S. Sandhu, A. Maltsev, E. Jacobsen, A. Sadri", title: "Systems and methods for adaptive bit loading in a multiple antenna orthogonal frequency division multiplexed communication system" },
+      { num: "US7720470", date: "May 18, 2010", authors: "J. Shi, Q. Li, H. Sun, M. Ho", title: "Reference signals for downlink beamforming validation in wireless multicarrier MIMO channel" },
+      { num: "US7672387", date: "March 2, 2010", authors: "X. Lin, Q. Li, K. Holt, R. Blackham, M. Ho", title: "Multiple input, multiple output wireless communication system, associated methods and data structures" },
+      { num: "US7668102", date: "Feb 23, 2010", authors: "Q. Li, M. Ho", title: "Techniques to manage retransmissions in a wireless network" },
+      { num: "US7623603", date: "Nov 24, 2009", authors: "Q. Li, G. Li, S. Zheng, M. Ho, X. Wu", title: "Intersymbol interference mitigation" },
+      { num: "US7567612", date: "July 28, 2009", authors: "A. P. Stephens, Q. Li, X. Lin, M. Ho", title: "SDMA communications with non-immediate block acknowledgement" },
+      { num: "US7532564", date: "May 12, 2009", authors: "J. Foerster, M. Ho, S. Somayazulu, K. Tinsley", title: "Sub-banded ultra-wideband communications system" },
+      { num: "US7436903", date: "Oct 14, 2008", authors: "S. Sandhu, M. Ho", title: "Multicarrier transmitter and method for transmitting multiple data streams with cyclic delay diversity" },
+      { num: "US7415245", date: "Aug 19, 2008", authors: "K. Tinsley, J. Foerster, M. Ho, E. Green, L. Franca-Neto, S. Narendra", title: "Pulse-shaping signals for ultrawideband communication" },
+      { num: "US7408908", date: "Aug 5, 2008", authors: "Q. Li, X. Lin, M. Ho, A. Stephens", title: "Variable SDMA ACK timeout" },
+      { num: "US7394858", date: "July 1, 2008", authors: "J. Sadowsky, M. Ho, S. Sandhu, A. Maltsev, E. Jacobsen, A. Sadri", title: "Systems and methods for adaptive bit loading in a multiple antenna orthogonal frequency division multiplexed communication system" },
+      { num: "US7292620", date: "Nov 6, 2007", authors: "E. Green, M. Ho, J. Foerster", title: "Method and apparatus to generate a clock-based transmission" },
+      { num: "US7263147", date: "Aug 28, 2007", authors: "Q. Li, X. Lin, M. Ho", title: "Low bit error rate antenna switch for wireless communications" },
+      { num: "US7106781", date: "Sept 12, 2006", authors: "B. Agee, M. Bromberg, D. Gerlach, D. Gibbons, J. Golden, M. Ho, et al.", title: "Highly bandwidth efficient communications" },
+      { num: "US7006583", date: "Feb 28, 2006", authors: "M. Ho and J. Foerster", title: "Method and apparatus for receiving differential ultra-wideband signals" },
+      { num: "US6970448", date: "Nov 29, 2005", authors: "C. Sparrell, R. Aiello, G. Rogerson, M. Ho", title: "Wireless TDMA system and method for network communications (Fantasma Networks)" },
+      { num: "US6621851", date: "Sept 16, 2003", authors: "B. Agee, M. Bromberg, D. Gerlach, D. Gibbons, J. Golden, M. Ho, et al.", title: "Priority messaging method for a discrete multitone spread spectrum communications system" },
+      { num: "US6529303", date: "March 4, 2003", authors: "M. Rowan, D. Upham, A. Elmer, L. Newell, D. Pechner, A. Kou, J. Coward, N. Swenson, M. Ho, et al.", title: "Optical communications networks utilizing frequency division multiplexing (Kestrel Solutions)" },
+      { num: "US6452945", date: "Sept 17, 2002", authors: "D. Upham, A. Elmer, L. Newell, D. Pechner, A. Kou, M. Rowan, J. Coward, N. Swenson, M. Ho", title: "Electrical add-drop multiplexing for optical communications networks utilizing frequency division multiplexing" },
+      { num: "US6359923", date: "March 19, 2002", authors: "B. Agee, M. Bromberg, D. Gerlach, D. Gibbons, J. Golden, M. Ho, et al.", title: "Highly bandwidth efficient communications (AT&T / Radix Technologies)" },
+      { num: "US5317596", date: "May 31, 1994", authors: "M. Ho and J.M. Cioffi", title: "Method and apparatus for echo cancellation with discrete multitone modulation (Top 10 revenue-generating Stanford patent)" }
+    ];
+
+    const pubListEl = document.getElementById("pub-list");
+    const patentListEl = document.getElementById("patent-list");
+    const searchInput = document.getElementById("searchInput");
+    const tabBtns = document.querySelectorAll(".tab-btn");
+    const pubSec = document.getElementById("publications-section");
+    const patentSec = document.getElementById("patents-section");
+
+    document.getElementById("pub-count").textContent = publications.length;
+    document.getElementById("patent-count").textContent = patents.length;
+
+    let currentFilter = "all";
+
+    function render() {
+      const q = searchInput.value.trim().toLowerCase();
+
+      pubSec.classList.toggle("hidden", currentFilter === "patent");
+      patentSec.classList.toggle("hidden", currentFilter === "pub");
+
+      const filteredPubs = publications.filter(p =>
+        `${p.year} ${p.authors} ${p.title} ${p.venue} ${p.award || ""}`.toLowerCase().includes(q)
+      );
+      pubListEl.innerHTML = filteredPubs.length
+        ? filteredPubs.map(p => {
+            const scholarUrl = `https://scholar.google.com/scholar?q=${encodeURIComponent('"' + p.title + '"')}`;
+            return `
+              <div class="entry ${p.award ? "award" : ""}">
+                <div class="entry-title">
+                  ${p.title}
+                  <span class="badge badge-year">${p.year}</span>
+                  ${p.award ? `<span class="badge badge-award">${p.award}</span>` : ""}
+                </div>
+                <div class="entry-meta">${p.authors} &mdash; <em>${p.venue}</em></div>
+                <div class="entry-links">
+                  <a href="${scholarUrl}" target="_blank" rel="noopener">View on Google Scholar &rarr;</a>
+                </div>
+              </div>
+            `;
+          }).join("")
+        : "<p>No matching publications found.</p>";
+
+      const filteredPatents = patents.filter(pt =>
+        `${pt.num} ${pt.date} ${pt.authors} ${pt.title}`.toLowerCase().includes(q)
+      );
+      patentListEl.innerHTML = filteredPatents.length
+        ? filteredPatents.map(pt => {
+            const gpUrl = `https://patents.google.com/patent/${pt.num}/en`;
+            return `
+              <div class="entry">
+                <div class="entry-title">
+                  ${pt.title}
+                  <span class="badge badge-patent">${pt.num}</span>
+                </div>
+                <div class="entry-meta">${pt.authors} &mdash; Issued ${pt.date}</div>
+                <div class="entry-links">
+                  <a href="${gpUrl}" target="_blank" rel="noopener">View on Google Patents &rarr;</a>
+                </div>
+              </div>
+            `;
+          }).join("")
+        : "<p>No matching patents found.</p>";
+    }
+
+    searchInput.addEventListener("input", render);
+    tabBtns.forEach(btn => {
+      btn.addEventListener("click", () => {
+        tabBtns.forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        currentFilter = btn.dataset.filter;
+        render();
+      });
+    });
+
+    render();
+  </script>
+</body>
+</html>
